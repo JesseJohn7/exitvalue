@@ -124,9 +124,9 @@ export default function Home() {
       <header className="sticky top-0 z-20 border-b border-white/10 bg-[#0b0f17]/80 backdrop-blur">
         <div className="mx-auto flex max-w-5xl items-center justify-between px-5 py-3.5">
           <a href="#" className="flex items-center gap-2 text-lg font-bold tracking-tight">
-            <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-emerald-400 text-sm font-black text-black">
+           {/*  <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-emerald-400 text-sm font-black text-black">
               E
-            </span>
+            </span> */}
             ExitValue
           </a>
           <nav className="hidden gap-6 text-sm text-slate-400 sm:flex">
