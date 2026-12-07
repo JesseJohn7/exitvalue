@@ -60,4 +60,4 @@ export default function Home() {
       <footer className="mt-10 text-xs text-gray-500">Data by CoinGecko API</footer>
     </main>
   );
-}
+} 
