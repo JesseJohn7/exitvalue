@@ -10,7 +10,7 @@ It is read-only. There is no wallet connection, no signature request and no sign
 |---|---|
 | **Live app** | https://exitvalue.vercel.app |
 | **Repository** | https://github.com/JesseJohn7/exitvalue |
-| **Demo video (3 min)** | PASTE_YOUR_VIDEO_LINK_HERE |
+| **Demo video (3 min)** | https://www.loom.com/share/271681c53a124fa4b506118c7b5dc896 |
 | **Hackathon track** | Long Tail: Trading & Financial Markets with Coingecko Data |
 
 ![ExitValue home page](docs/screenshot-hero.png)
